@@ -51,7 +51,7 @@ published: 2022.01.10
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-business-parent</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
     <relativePath/>
 </parent>
 
@@ -145,7 +145,7 @@ mkdir -p bin
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-business-parent</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
 </parent>
 
 <artifactId>user-service</artifactId>

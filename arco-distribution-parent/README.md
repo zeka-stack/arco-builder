@@ -49,7 +49,7 @@ published: 2022.01.11
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-business-distribution</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
 </parent>
 ```
 
@@ -61,7 +61,7 @@ published: 2022.01.11
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-doc-distribution</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
 </parent>
 ```
 

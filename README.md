@@ -376,7 +376,7 @@ docs/
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-business-parent</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
     <relativePath/>
 </parent>
 
@@ -399,7 +399,7 @@ docs/
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-component-parent</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
     <relativePath/>
 </parent>
 
@@ -549,7 +549,7 @@ my-project/
 <parent>
     <groupId>dev.dong4j</groupId>
     <artifactId>arco-business-parent</artifactId>
-    <version>3.0.0-SNAPSHOT</version>
+    <version>2027.2.28</version>
 </parent>
 
 <!-- 自动获得以下功能： -->
